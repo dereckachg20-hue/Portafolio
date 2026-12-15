@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dereck Chavarría · Portafolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <nav class="contenedor">
+    <a class="logo" href="#home">Dereck<span>Chavarría</span></a>
+    <button id="menu-btn" aria-expanded="false" aria-label="Abrir menú">☰</button>
+    <ul id="menu"><li><a href="#about">Sobre mí</a></li><li><a href="#education">Educación</a></li><li><a href="#skills">Habilidades</a></li><li><a href="#projects">Proyectos</a></li><li><a href="#experience">Experiencia</a></li><li><a href="#certifications">Certificaciones</a></li><li><a href="#contact">Contacto</a></li></ul>
+  </nav>
+</header>
+<main>
+  <section id="home"><div class="contenedor home">
+    <img class="foto" src="img/foto.jpg" alt="Foto de Dereck Chavarría">
+    <div>
+      <p class="estrellas">★★★★★</p>
+      <h1>Dereck Adrián Chavarría González</h1>
+      <p class="rol">Bachiller en Tecnología · Futuro licenciado en Ciberseguridad</p>
+      <div class="botones"><a class="btn" href="#projects">Ver proyectos</a><a class="btn borde" href="#contact">Contáctame</a><a class="btn borde" href="CV-Dereck-Chavarria.docx" download="CV-Dereck-Chavarria.docx">Descargar CV</a></div>
+    </div>
+  </div></section>
+
+  <section id="about"><div class="contenedor">
+    <p class="etiqueta">Sobre mí</p>
+    <h2>Quién soy</h2>
+    <div class="texto"><p>Terminé el bachillerato en Tecnología y voy a empezar en la Universidad Tecnológica de Panamá (UTP). Fui becario del Programa ¡Supérate!, donde fortalecí mis competencias en inglés, tecnología y desarrollo personal. Me comunico y comprendo conversaciones en inglés con confianza, y manejo Microsoft Excel, Word y Canva.</p><p>Asumo los retos con responsabilidad, colaboro en equipo, me comunico con claridad y me adapto a nuevos entornos.</p><p>Quiero estudiar la Licenciatura en Ciberseguridad y busco mi primera oportunidad para aportar lo que sé y aprender de cada experiencia.</p></div>
+  </div></section>
+
+  <section id="education"><div class="contenedor">
+    <p class="etiqueta">Educación</p>
+    <h2>Mi formación</h2>
+    <div class="linea"><div><h3>Licenciatura en Ciberseguridad (por iniciar)</h3><p class="lugar">Universidad Tecnológica de Panamá (UTP)</p></div><div><h3>Bachiller en Tecnología</h3><p class="lugar">Instituto Fermín Naudeau</p><p class="fecha">2021 – 2026</p></div><div><h3>Programa ¡Supérate!</h3><p class="lugar">Fundación JUPÁ</p><p class="fecha">2024 – 2026</p></div></div>
+  </div></section>
+
+  <section id="skills"><div class="contenedor">
+    <p class="etiqueta">Habilidades</p>
+    <h2>Lo que sé hacer</h2>
+    <div class="dos-columnas"><div><h3>Técnicas</h3><ul class="chips"><li>Microsoft Excel (Experto)</li><li>Microsoft Word</li><li>Google Workspace</li><li>Canva</li><li>Inglés (B2)</li><li>Análisis de datos</li><li>Servicio al cliente</li></ul></div><div><h3>Blandas</h3><ul class="chips"><li>Trabajo en equipo</li><li>Liderazgo</li><li>Adaptabilidad</li><li>Organización</li><li>Gestión del tiempo</li><li>Resolución de problemas</li><li>Responsabilidad</li><li>Proactividad</li></ul></div></div>
+  </div></section>
+
+  <section id="projects"><div class="contenedor">
+    <p class="etiqueta">Proyectos</p>
+    <h2>Lo que he construido</h2>
+    <div class="rejilla"><article class="card"><span class="tipo">Expo Tech 2026</span><h3>Thinking</h3><p>Aplicación del proyecto Digital Talent, del Programa ¡Supérate! JUPÁ.</p><p class="yo"><strong>Mi aporte:</strong> Fui líder y me encargué del desarrollo de la aplicación en CodePen. También elaboré la base de datos que alimentó las funciones clave y colaboré en la integración del sistema.</p><p class="tags">CodePen · Base de datos · Liderazgo · Trabajo en equipo</p></article><article class="card"><span class="tipo">Expo de Logros 2025</span><h3>Aplicación a medida</h3><p>Aplicación con funciones basadas en las necesidades del cliente.</p><p class="yo"><strong>Mi aporte:</strong> Fui programador y organicé las tareas del equipo para cumplir los entregables a tiempo.</p><p class="tags">CodePen · Programación · Organización</p></article></div>
+  </div></section>
+
+  <section id="experience"><div class="contenedor">
+    <p class="etiqueta">Experiencia</p>
+    <h2>Mi experiencia</h2>
+    <div class="linea"><div class="puesto"><h3>Pasante de Posventa y Bodega</h3><p class="lugar">Grupo Fasa BMW · Posventa</p><p class="fecha">Pasantía de una semana · Panamá · septiembre 2026</p><ul><li>Elaboré facturas y revisé y asigné precios a los productos.</li><li>Recibí, inspeccioné y organicé la mercancía en el inventario.</li><li>Verifiqué la disponibilidad y el estado de los artículos.</li></ul></div><div class="puesto"><h3>Facilitador · Día de las Buenas Acciones</h3><p class="lugar">Comité de Deportes · Programa ¡Supérate! JUPÁ</p><p class="fecha">Panamá · 2026</p><ul><li>Dirigí actividades deportivas para más de 40 niños y niñas de la comunidad de Kuna Nega.</li><li>Colaboré con otros comités en la planificación y ejecución de las actividades.</li></ul></div></div>
+  </div></section>
+
+  <section id="certifications"><div class="contenedor">
+    <p class="etiqueta">Certificaciones</p>
+    <h2>Mis certificados</h2>
+    <div class="rejilla"><article class="card cert"><div class="insignia">MOS</div><div><h3>Microsoft Office Specialist: Excel Expert</h3><p class="entidad">Microsoft · Credly</p><a class="enlace" href="https://www.credly.com/badges/6b0da076-7043-485d-a51f-c7d6855edddd" target="_blank" rel="noopener">Ver credencial</a></div></article><article class="card cert"><div class="insignia">MOS</div><div><h3>Microsoft Office Specialist: Excel Associate (Office 2019)</h3><p class="entidad">Certiport · 2026</p></div></article><article class="card cert"><div class="insignia">TOEIC</div><div><h3>TOEIC (Test of English for International Communication)</h3><p class="entidad">ETS · 2025</p></div></article></div>
+  </div></section>
+
+  <section id="contact"><div class="contenedor">
+    <p class="etiqueta">Contacto</p>
+    <h2>Hablemos</h2>
+    <div class="contacto"><div class="dato"><span>Correo</span><a href="mailto:dereckachg20@gmail.com">dereckachg20@gmail.com</a></div><div class="dato"><span>LinkedIn</span><a href="https://www.linkedin.com/in/dereck-chavarr%C3%ADa-gonz%C3%A1lez-6224aa420/" target="_blank" rel="noopener">Dereck Chavarría González</a></div><div class="dato"><span>Ubicación</span><span>San Miguelito, Panamá</span></div></div>
+  </div></section>
+</main>
+<footer>© <span id="anio"></span> Dereck Adrián Chavarría González</footer>
+<script src="main.js"></script>
+</body>
+</html>
